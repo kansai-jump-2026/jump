@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>関西メン地下ランダム</title>
+<style>
+:root{--bg:#fff;--tx:#1f1a2e;--ac:#d4206a;--ac-tx:#fff;color-scheme:light only}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--tx);font-family:"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center}
+a{background:var(--ac);color:var(--ac-tx);font-weight:800;padding:14px 22px;border-radius:12px;text-decoration:none;visibility:hidden}
+a.show{visibility:visible}
+</style></head><body>
+<p id="m"></p>
+<a id="b" href="#">もう一度ランダムに飛ぶ</a>
+<script>
+var IDS=["ELVA_SHOHEI","ELVA_RYUTO","ELVA_SORA","ELVA_TOM__","Lumi7_mamoru","Lumi7_yudai","Lumi7_hiromu","Lumi7_yusuke","Lumi7_rio","Lumi7_takuto","Lumi7_yu","neo_kosei","neo_sho_","neo_nagisa","neo_ibuki","ican_sae","ican_kuon","ican_mio_","ican_ryan_","ican_j_","crush_kaisei_1","crush_yusuke_3","CRUSH_yu_ki5","crush_leon_4","crush_seon_2","yugoku_Shuga","yugoku_ruka","yugoku_riwo","yugoku_uturo","yugoku_nano","kimisora_komugi","kimisora_ran","kimisora_hijiri","kimisora_ituki","nvln_takumi","nvln_tatsumi","nvln_kou","nvln__kazuya","nvln_yoshi","nvln_keito","sucrebox_hibiki","sucrebox_sou","sucrebox_haru","sucrebox_reiken","sucrebox_hikari","mazeraid_ren","mazeraid_momo","mazeraid_sui","mazeraid_rui","bj_naoya","bj_sunao","bj_takuma","bj_raito","bj_tsumugi","bj_jazzzzz","FRR_rei","FRR_tsubasa","FRR_towa","FRR_yuri","FRR_nagi","frr_aoii","nnwl_kazuya","nnwl_luca","nnwl_io","Kotarou_NCMvmt","REO_NCMvmt","YUKI_NCMvmt","JO_NCMvmt","RVR_rin0615","RVR_maru0123","RVR_ruka0607","VELLE_taichi","VELLE_yusuke","VELLE_kazuki","VELLE_fumiya","VELLE_kento"];
+function pick(){return "https://x.com/"+IDS[Math.floor(Math.random()*IDS.length)]+"?s=11";}
+var b=document.getElementById("b");
+b.addEventListener("click",function(e){e.preventDefault();location.href=pick();});
+try{location.replace(pick());}catch(e){}
+setTimeout(function(){document.getElementById("m").textContent="自動で移動できなかったときは、下のボタンを押してください。";b.className="show";},1500);
+</script></body></html>
